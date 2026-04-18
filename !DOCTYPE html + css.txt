@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2 class="logo">Portfolio</h2>
+
+        <ul>
+            <li><a href="#" onclick="navClick('Home')">Home</a></li>
+            <li><a href="#" onclick="navClick('About')">About</a></li>
+            <li><a href="#" onclick="navClick('Skills')">Skills</a></li>
+            <li><a href="#" onclick="navClick('Services')">Services</a></li>
+            <li><a href="#" onclick="navClick('Portfolio')">Portfolio</a></li>
+            <li><a href="#" onclick="navClick('Contact')">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <!-- Left Image -->
+        <div class="hero-img">
+          <img src="https://png.pngtree.com/thumb_back/fh260/background/20250303/pngtree-muslim-girl-image_17040694.jpg" alt="Profile Picture">
+        </div>
+
+        <!-- Right Content -->
+        <div class="hero-text">
+
+            <h3>Hello!</h3>
+            <h1>I am Hajra Khurshid</h1>
+            <p>I am a Front-End Developer</p>
+
+            <!-- Social Icons -->
+            <div class="social">
+
+                <div class="icon" onclick="openSocial('Facebook')">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </div>
+
+                <div class="icon" onclick="openSocial('LinkedIn')">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+
+                <div class="icon" onclick="openSocial('Instagram')">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+
+            </div>
+
+            <!-- Buttons -->
+            <div class="actions">
+                <button class="hire">Hire Me</button>
+                <button class="contact">Contact Me</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- JavaScript -->
+    <script>
+        function openSocial(platform) {
+            alert(platform + " icon clicked!");
+        }
+
+        function navClick(section) {
+            alert(section + " clicked!");
+        }
+
+        document.querySelector(".hire").addEventListener("click", function () {
+            alert("You clicked Hire Me!");
+        });
+
+        document.querySelector(".contact").addEventListener("click", function () {
+            alert("You clicked Contact Me!");
+        });
+    </script>
+
+</body>
+</html>
